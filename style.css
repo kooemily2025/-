@@ -1,0 +1,22 @@
+:root{--bg:#F4F6FB;--card:#fff;--primary:#4F6BED;--text:#1F2430;--sub:#8A90A2;--track:#E6E9F2;--input:#F0F2F8;color-scheme:light;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#12141A;--card:#1C1F28;--text:#ECEEF5;--sub:#8F96AA;--track:#2A2E3A;--input:#252935;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#12141A;--card:#1C1F28;--text:#ECEEF5;--sub:#8F96AA;--track:#2A2E3A;--input:#252935;color-scheme:dark}
+html{background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--text);font-family:-apple-system,"Apple SD Gothic Neo","Malgun Gothic",system-ui,sans-serif;min-height:100vh}
+.wrap{max-width:480px;margin:0 auto;padding:0 16px 32px}
+header{background:linear-gradient(135deg,#4F6BED,#7A5CF0);color:#fff;text-align:center;padding:22px 16px;margin:0 -16px 16px;border-radius:0 0 20px 20px}
+h1{margin:0 0 4px;font-size:22px}
+header p{margin:0;font-size:13px;opacity:.85}
+form{display:flex;gap:8px;background:var(--card);padding:12px;border-radius:14px}
+input{min-width:0;border:0;background:var(--input);color:var(--text);padding:12px;border-radius:10px;font-size:16px}
+#name{flex:1}#score{width:84px}
+button.add{border:0;background:var(--primary);color:#fff;font-weight:700;padding:0 16px;border-radius:10px;font-size:15px;cursor:pointer}
+.item{background:var(--card);border-radius:14px;padding:12px;margin-top:10px;display:grid;grid-template-columns:40px 1fr auto auto;gap:4px 12px;align-items:center}
+.badge{grid-row:span 2;height:40px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800;font-size:17px;background:var(--track);color:var(--sub)}
+.name{font-weight:700;font-size:16px;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pt{color:var(--primary);font-weight:700}
+.del{border:0;background:none;color:var(--sub);font-size:20px;cursor:pointer;padding:0 2px}
+.track{grid-column:2/5;height:6px;background:var(--track);border-radius:3px;overflow:hidden}
+.fill{height:100%;border-radius:3px;transition:width .4s}
+.empty{text-align:center;color:var(--sub);padding:60px 0}
+.reset{display:block;margin:20px auto 0;border:0;background:none;color:var(--sub);font-size:13px;cursor:pointer}
