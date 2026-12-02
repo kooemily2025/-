@@ -1,4 +1,4 @@
-const MEDAL={1:"#F5B301",2:"#A7B0BE",3:"#CD7F32"};
+const MEDAL={1:"#DAA520",2:"#D3D3D3",3:"#CD853F"};
 let items=[];
 try{items=JSON.parse(localStorage.getItem("ranking")||"[]")}catch(e){}
 function save(){try{localStorage.setItem("ranking",JSON.stringify(items))}catch(e){}}
